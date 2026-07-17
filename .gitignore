@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+build/
+dist/
+dist-release/
+SF SpeedRun.app/
+FlowLocal.app/
+assets/ffmpeg/
+_git/

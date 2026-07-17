@@ -1,0 +1,8 @@
+{
+  "hotkey": "alt_r",
+  "model": "mlx-community/parakeet-tdt-0.6b-v3",
+  "remove_fillers": ["um", "umm", "uhm", "uh", "uhh", "er", "erm", "mhm", "hmm"],
+  "restore_clipboard": true,
+  "sounds": true,
+  "min_seconds": 0.25
+}

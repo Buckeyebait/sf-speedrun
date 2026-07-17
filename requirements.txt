@@ -1,0 +1,12 @@
+# Upper bound: transcriber.py's fast path calls get_logmel/generate directly
+# (internal API, verified against 0.5.2) — re-verify before raising the cap.
+parakeet-mlx>=0.3,<0.6
+sounddevice>=0.5
+pynput>=1.7.7
+rumps>=0.4
+numpy
+# floors on parakeet-mlx's transitive deps (via librosa) — without these, the
+# resolver can land on ancient numba/llvmlite that only builds from source and
+# hard-blocks Python >=3.10
+numba>=0.60
+llvmlite>=0.44
